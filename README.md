@@ -17,7 +17,7 @@ docker run --rm -p3000:3000 govuk-synthetic-test-app
 OR
 
 ```sh
-rackup app.ru -o 0.0.0.0 -p 3000
+puma -p 3000
 ```
 
 You should then be able to browse the web app on http://localhost:3000/.
