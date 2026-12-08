@@ -27,7 +27,7 @@ jobs:
     #   (github.event_name == 'workflow_dispatch' && startsWith(github.event.release.tag_name, 'v')) ||
     #   (github.event_name == 'release' && contains(join(fromJSON('["gov-uk-synthetic-test-app-canary[bot]", "govuk-ci"]')), github.actor))
     name: Build and publish image
-    uses: alphagov/govuk-infrastructure/.github/workflows/build-push-arm-image.yml@main
+    uses: alphagov/govuk-infrastructure/.github/workflows/build-push-arm-image.yml@fix-excessive-local-files
     with:
       gitRef: ${{ inputs.gitRef || github.event.release.tag_name }}
     permissions:
