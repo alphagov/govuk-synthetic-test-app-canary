@@ -10,6 +10,7 @@ COPY . .
 
 FROM $base_image
 WORKDIR $APP_HOME
+
 COPY --from=builder /usr/local/bundle /usr/local/bundle
 COPY --from=builder $APP_HOME .
 
